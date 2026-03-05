@@ -1,0 +1,8 @@
+[package]
+name = "python"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+maturin_sdist_issue = { path = "../../crates/maturin_sdist_issue" }
+pyo3 = { version = "0.26.0", features = ["extension-module", "generate-import-lib"] }

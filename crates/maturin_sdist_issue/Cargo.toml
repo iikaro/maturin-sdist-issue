@@ -1,0 +1,9 @@
+[package]
+name = "maturin_sdist_issue"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "maturin_sdist_issue"
+crate-type = ["lib", "cdylib"]
+path = "src/lib.rs"
